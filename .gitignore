@@ -1,0 +1,5 @@
+*.log
+.env
+Modules
+Scripts
+profile.ps1
